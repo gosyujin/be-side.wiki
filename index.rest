@@ -9,7 +9,6 @@ Welcome to be-side's documentation!
 .. toctree::
    :maxdepth: 2
    :caption: 目次
-   :glob:
 
    2015
    2014
