@@ -1,4 +1,3 @@
-bundle exec ruby description_parser.rb 2010
 243
 ====
 
